@@ -1,0 +1,66 @@
+placement_id,participant_id,employer_id,program,funder,start_date,hourly_wage
+PL0001,P001,E10,healthcare-pathway,Workforce Board,2025-12-17,17.47
+PL0002,P002,E07,healthcare-pathway,Apprenticeship Grant,2026-08-23,16.50
+PL0003,P003,E03,healthcare-pathway,Apprenticeship Grant,2026-01-11,23.38
+PL0004,P004,E10,healthcare-pathway,Workforce Board,2026-10-04,22.63
+PL0005,P007,E01,healthcare-pathway,Private Foundation,2026-07-31,21.48
+PL0006,P012,E07,healthcare-pathway,Private Foundation,2026-05-11,24.31
+PL0007,P013,E05,healthcare-pathway,Private Foundation,2026-02-09,16.57
+PL0008,P019,E01,healthcare-pathway,Apprenticeship Grant,2026-04-02,17.69
+PL0009,P020,E07,healthcare-pathway,Private Foundation,2026-01-05,19.03
+PL0010,P021,E10,healthcare-pathway,Workforce Board,2026-10-25,20.44
+PL0011,P022,E07,healthcare-pathway,Workforce Board,2026-01-04,20.66
+PL0012,P023,E05,healthcare-pathway,Workforce Board,2026-09-30,16.61
+PL0013,P024,E03,healthcare-pathway,Private Foundation,2026-04-12,18.38
+PL0014,P026,E10,healthcare-pathway,Workforce Board,2025-11-09,18.90
+PL0015,P027,E03,healthcare-pathway,Workforce Board (WIOA),2026-02-28,21.72
+PL0016,P028,E07,healthcare-pathway,Workforce Board (WIOA),2026-03-22,18.43
+PL0017,P031,E07,healthcare-pathway,Workforce Board (WIOA),2026-02-22,20.02
+PL0018,P032,E05,healthcare-pathway,Workforce Board,2026-02-02,21.42
+PL0019,P033,E07,healthcare-pathway,Private Foundation,2026-06-09,22.49
+PL0020,P034,E07,healthcare-pathway,Workforce Board (WIOA),2026-11-02,21.11
+PL0021,P035,E01,healthcare-pathway,Workforce Board,2026-05-27,23.62
+PL0022,P036,E05,healthcare-pathway,Apprenticeship Grant,2026-07-13,20.01
+PL0023,P037,E03,healthcare-pathway,Workforce Board,2026-01-09,16.60
+PL0024,P039,E03,healthcare-pathway,Workforce Board,2026-05-24,17.30
+PL0025,P040,E10,healthcare-pathway,Workforce Board,2026-08-31,20.41
+PL0026,P042,E07,healthcare-pathway,Apprenticeship Grant,2026-01-21,20.28
+PL0027,P043,E10,healthcare-pathway,Workforce Board,2026-09-14,16.94
+PL0028,P044,E07,healthcare-pathway,Workforce Board,2026-09-05,18.95
+PL0029,P047,E01,healthcare-pathway,Workforce Board,2026-11-10,16.39
+PL0030,P049,E01,healthcare-pathway,Workforce Board,2026-09-29,23.49
+PL0031,P054,E03,healthcare-pathway,Workforce Board,2026-06-03,21.31
+PL0032,P058,E11,career-navigation,Apprenticeship Grant,2026-05-24,21.90
+PL0033,P059,E04,career-navigation,Workforce Board,2025-11-09,19.20
+PL0034,P060,E06,career-navigation,Apprenticeship Grant,2026-05-16,18.04
+PL0035,P061,E09,career-navigation,Workforce Board,2026-02-09,21.69
+PL0036,P064,E11,career-navigation,Workforce Board (WIOA),2026-01-08,21.75
+PL0037,P065,E04,career-navigation,Private Foundation,2026-09-30,22.58
+PL0038,P069,E04,career-navigation,Workforce Board,2026-03-24,24.37
+PL0039,P070,E04,career-navigation,Workforce Board,2025-10-23,21.41
+PL0040,P073,E08,career-navigation,Private Foundation,2026-01-26,23.59
+PL0041,P078,E04,career-navigation,Workforce Board (WIOA),2025-11-24,21.98
+PL0042,P080,E06,career-navigation,Workforce Board (WIOA),2026-10-11,23.88
+PL0043,P088,E09,career-navigation,Apprenticeship Grant,2026-08-30,22.69
+PL0044,P090,E08,career-navigation,Apprenticeship Grant,2026-02-20,16.72
+PL0045,P094,E08,career-navigation,Private Foundation,2026-01-17,17.91
+PL0046,P096,E02,career-navigation,Private Foundation,2026-05-30,23.59
+PL0047,P098,E11,career-navigation,Workforce Board,2026-01-19,22.25
+PL0048,P100,E04,career-navigation,Apprenticeship Grant,2026-07-25,21.66
+PL0049,P104,E06,adult-education,Workforce Board,2026-08-09,16.76
+PL0050,P105,E08,adult-education,Apprenticeship Grant,2026-04-04,15.76
+PL0051,P106,E11,adult-education,Apprenticeship Grant,2025-11-28,22.69
+PL0052,P107,E11,adult-education,Workforce Board,2026-03-03,16.39
+PL0053,P108,E06,adult-education,Apprenticeship Grant,2026-02-17,20.25
+PL0054,P109,E12,adult-education,Workforce Board,2025-10-19,22.18
+PL0055,P110,E12,adult-education,Workforce Board,2026-01-26,24.25
+PL0056,P112,E12,adult-education,Apprenticeship Grant,2025-10-11,20.12
+PL0057,P115,E09,adult-education,Private Foundation,2026-03-29,24.42
+PL0058,P116,E12,adult-education,Workforce Board (WIOA),2025-10-01,22.60
+PL0059,P118,E08,adult-education,Workforce Board,2026-11-11,18.18
+PL0060,P120,E12,adult-education,Workforce Board (WIOA),2026-03-03,19.91
+PL0061,P121,E09,adult-education,Workforce Board (WIOA),2026-05-31,17.05
+PL0062,P122,E06,adult-education,Workforce Board,2026-09-20,17.01
+PL0063,P124,E12,adult-education,Apprenticeship Grant,2025-11-01,17.25
+PL0064,P125,E06,adult-education,Private Foundation,2026-07-09,24.46
+PL0065,P049,E01,healthcare-pathway,Workforce Board,2026-09-29,23.49

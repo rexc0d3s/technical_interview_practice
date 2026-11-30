@@ -1,0 +1,13 @@
+employer_id,name,industry,contact_email
+E01,Harbor Health System,healthcare,hr@harborhealthsystem.example
+E02,Ridge Logistics,logistics,hr@ridgelogistics.example
+E03,Lancaster General Care,healthcare,hr@lancastergeneralcare.example
+E04,Susquehanna Manufacturing,manufacturing,hr@susquehannamanufacturing.example
+E05,Blue Mountain Senior Living,healthcare,hr@bluemountainseniorliving.example
+E06,Conewago Builders,construction,hr@conewagobuilders.example
+E07,Penn Valley Pharmacy,healthcare,hr@pennvalleypharmacy.example
+E08,Riverfront Hotel Group,hospitality,hr@riverfronthotelgroup.example
+E09,Allegheny Tool and Die,manufacturing,hr@alleghenytoolanddie.example
+E10,Millbrook Home Care,healthcare,hr@millbrookhomecare.example
+E11,Capital Area Transit,transportation,hr@capitalareatransit.example
+E12,Juniata Food Services,hospitality,hr@juniatafoodservices.example

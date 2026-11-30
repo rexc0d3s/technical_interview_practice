@@ -1,0 +1,23 @@
+training_id,employer_id,title,delivered_on,fee
+T01,E01,Customer Service Basics,2025-10-04,4300
+T02,E02,Medication Aide Prep,2026-02-25,4100
+T03,E03,Customer Service Basics,2026-01-05,1900
+T04,E04,Supervisor Essentials,2025-08-04,2200
+T05,E05,Supervisor Essentials,2026-08-27,1500
+T06,E06,OSHA 10,2026-07-19,2600
+T07,E07,OSHA 10,2026-01-16,2200
+T08,E08,Supervisor Essentials,2026-03-07,1700
+T09,E09,Supervisor Essentials,2026-09-25,5000
+T10,E10,Supervisor Essentials,2025-12-13,6000
+T11,E11,Forklift Safety,2025-10-14,5900
+T12,E12,Forklift Safety,2026-05-25,4400
+T13,E01,Supervisor Essentials,2026-01-20,3000
+T14,E02,Phlebotomy Refresher,2026-02-22,5400
+T15,E03,Customer Service Basics,2026-10-16,1500
+T16,E04,Customer Service Basics,2026-10-17,2900
+T17,E05,Medication Aide Prep,2026-07-27,4000
+T18,E06,Phlebotomy Refresher,2025-10-11,4000
+T19,E07,Digital Skills,2026-03-22,3600
+T20,E08,Forklift Safety,2026-06-15,2200
+T21,E09,Medication Aide Prep,2025-12-12,5500
+T22,E10,Digital Skills,2025-11-23,1900

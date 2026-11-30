@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "keystone-practice": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["src/server.ts"],
+      "env": { "KEYSTONE_ROLE": "finance" }
+    }
+  }
+}

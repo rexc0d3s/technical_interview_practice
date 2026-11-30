@@ -1,0 +1,34 @@
+{
+  "name": "keystone-practice-mcp",
+  "version": "0.1.0",
+  "description": "Practice MCP server over Keystone Forward data, with planted bugs to find and fix.",
+  "scripts": {
+    "seed": "node scripts/seed.ts",
+    "start": "node src/server.ts",
+    "call": "node scripts/call.ts",
+    "eval": "node tests/eval.ts",
+    "typecheck": "tsc",
+    "inspect": "npx @modelcontextprotocol/inspector node src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rexc0d3s/technical_interview_practice.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rexc0d3s/technical_interview_practice/issues"
+  },
+  "homepage": "https://github.com/rexc0d3s/technical_interview_practice#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  }
+}
